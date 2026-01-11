@@ -1,0 +1,17 @@
+[
+  {
+    "id": "development",
+    "name": "Development",
+    "description": "Tools for software development and coding"
+  },
+  {
+    "id": "design",
+    "name": "Design",
+    "description": "Design tools and resources"
+  },
+  {
+    "id": "productivity",
+    "name": "Productivity",
+    "description": "Tools to boost your productivity"
+  }
+]

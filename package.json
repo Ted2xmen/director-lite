@@ -1,7 +1,27 @@
 {
-  "name": "director-lite",
-  "version": "0.1.0",
-  "private": true,
+  "name": "directory-lite",
+  "version": "1.0.0",
+  "description": "A minimal, file-based directory for managing links and prompts",
+  "author": "ted2xmen",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ted2xmen/directory-lite.git"
+  },
+  "homepage": "https://github.com/ted2xmen/directory-lite#readme",
+  "bugs": {
+    "url": "https://github.com/ted2xmen/directory-lite/issues"
+  },
+  "keywords": [
+    "nextjs",
+    "directory",
+    "bookmarks",
+    "links",
+    "prompts",
+    "markdown",
+    "tailwindcss",
+    "react"
+  ],
   "scripts": {
     "dev": "next dev",
     "build": "next build",
@@ -9,6 +29,8 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "fuse.js": "^7.0.0",
+    "lucide-react": "^0.468.0",
     "next": "16.1.1",
     "react": "19.2.3",
     "react-dom": "19.2.3"
@@ -22,5 +44,8 @@
     "eslint-config-next": "16.1.1",
     "tailwindcss": "^4",
     "typescript": "^5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
   }
 }
