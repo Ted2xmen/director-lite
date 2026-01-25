@@ -1,0 +1,58 @@
+[
+  {
+    "name": "InVideo AI",
+    "url": "https://invideo.io",
+    "category": "video-automation",
+    "description": "Full long-form video generation from prompt. Stock footage integration, auto-subtitle, template library. Limited / Enterprise focus API availability.",
+    "tags": ["stock-footage", "auto-subtitle", "template-library", "long-form"]
+  },
+  {
+    "name": "HeyGen",
+    "url": "https://www.heygen.com",
+    "category": "video-automation",
+    "description": "Avatar-based storytelling and lip-sync. Talking photo, video translate, high-quality AI avatars. Strong API / Webhook support.",
+    "tags": ["talking-photo", "video-translate", "ai-avatars", "lip-sync"]
+  },
+  {
+    "name": "Creatomate",
+    "url": "https://creatomate.com",
+    "category": "headless-editing",
+    "description": "Template-based automated video production. Dynamic layers, n8n integration, auto-captioning. Developer-first / JSON based templates.",
+    "tags": ["dynamic-layers", "n8n-integration", "auto-captioning", "templates"]
+  },
+  {
+    "name": "Shotstack",
+    "url": "https://shotstack.io",
+    "category": "headless-editing",
+    "description": "Cloud-based video editing infrastructure. Programmatic editing, timeline-based API, massive scale. High-level REST API.",
+    "tags": ["programmatic-editing", "timeline-api", "cloud-infrastructure", "rest-api"]
+  },
+  {
+    "name": "Leonardo.ai",
+    "url": "https://leonardo.ai",
+    "category": "visual-consistency",
+    "description": "Character consistency and high-end image gen. Image guidance, daily free credits, in-built motion. Public API available.",
+    "tags": ["character-consistency", "image-guidance", "free-credits", "motion"]
+  },
+  {
+    "name": "Scenario",
+    "url": "https://www.scenario.com",
+    "category": "visual-consistency",
+    "description": "Consistent style training (LoRA). Custom model training, consistent characters, game asset focus. API available for developers.",
+    "tags": ["lora", "custom-models", "character-training", "game-assets"]
+  },
+  {
+    "name": "Replicate",
+    "url": "https://replicate.com",
+    "category": "raw-engine",
+    "description": "Running open-source AI models (Flux, Luma, etc.). Pay-per-second, massive model library, serverless. Highly flexible / Developer favorite.",
+    "tags": ["open-source", "flux", "luma", "pay-per-second", "serverless"]
+  },
+  {
+    "name": "ElevenLabs",
+    "url": "https://elevenlabs.io",
+    "category": "audio-voice",
+    "description": "Emotional and cinematic AI voiceovers. Speech-to-Speech, voice cloning, instant API. Top-tier API.",
+    "tags": ["voice-cloning", "speech-to-speech", "voiceovers", "cinematic"]
+  }
+]

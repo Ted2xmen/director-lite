@@ -13,5 +13,30 @@
     "id": "productivity",
     "name": "Productivity",
     "description": "Tools to boost your productivity"
+  },
+  {
+    "id": "video-automation",
+    "name": "Video Automation",
+    "description": "All-in-one platforms for video generation and automation"
+  },
+  {
+    "id": "headless-editing",
+    "name": "Headless Editing APIs",
+    "description": "Template-based automated video production APIs"
+  },
+  {
+    "id": "visual-consistency",
+    "name": "Visual Consistency",
+    "description": "Character consistency and style training tools"
+  },
+  {
+    "id": "raw-engine",
+    "name": "Raw Engine & Models",
+    "description": "Open-source AI models and engines"
+  },
+  {
+    "id": "audio-voice",
+    "name": "Audio & Voice",
+    "description": "AI voiceovers and audio generation tools"
   }
 ]
